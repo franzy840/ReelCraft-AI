@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Generated media
+preview_reel.mp4
+
+# Large assets (keep reproducible via Utilities/download_assets.py)
+Assets/broll_library/*.mp4
+Assets/music/*.mp3
+Models/
+
+# Node (if present)
+node_modules/
+
